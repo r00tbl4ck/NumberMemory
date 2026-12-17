@@ -1,0 +1,34 @@
+{
+  "_comment": "Design tunables for Number Memory. Missing keys fall back to built-in defaults.",
+  "schizomem": {
+    "startLength": 4,
+    "lengthIncreaseEvery": 15,
+    "curseUnlockEvery": 10,
+    "curseDuration": 10,
+    "permanentFromLevel": 30,
+    "permanentChance": 0.25,
+    "startHealth": 3,
+    "baseMemorizeTime": 1.6,
+    "memorizePerChar": 0.55,
+    "levelSpeedup": 0.015,
+    "maxLevelSpeedup": 1.5,
+    "hackDefensePenalty": 0.2,
+    "minMemorizeTime": 0.5,
+    "extraDigitAmount": 2,
+    "maxLength": 40
+  },
+  "hack": {
+    "triggerChance": 0.55,
+    "codeLength": 6,
+    "codeLengthGrowthEvery": 20,
+    "maxCodeLength": 10,
+    "baseTime": 6.0,
+    "timePerChar": 0.7
+  },
+  "basic": {
+    "progressiveEvery": 3,
+    "progressiveTimeFactor": 0.97,
+    "maxLength": 40,
+    "minMemorizeTime": 0.5
+  }
+}
